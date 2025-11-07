@@ -1,0 +1,82 @@
+body{
+	background:#cccccc;
+}
+.row{
+	margin:0px;
+}
+.edit{
+	background-color:#f0f0f0;
+	height:70px;
+	width:100%;
+}
+.wrapper-logout{
+	width:300px;
+	float: right;
+	margin-top: -30px;
+	text-align: right;
+	margin-right: -170px;
+}
+header{
+	box-sizing: border-box;
+	height: 70px;
+}
+header object{
+	height: 36px;
+}
+#document{
+	height: auto;
+	overflow: visible;
+}
+.sign
+{
+	background-color:white;
+	padding:50px;
+	text-align:center;
+}
+.header-con{
+	line-height: 2px;
+	text-transform: capitalize;
+	font-weight: 600;
+
+}
+.header-con:hover{
+	text-decoration:none;
+	background: blue;
+	color:white;
+	border-radius:10px;
+}
+.wrapper-con{
+	float: right;
+}
+/*
+*signup1
+*/
+
+.sign p
+{
+color:#53b1e5;
+font-size:18px;	
+}
+.input-box
+{
+	width:300px;
+	height:30px;
+	margin:10px;
+	border:1px solid black;
+}
+.submit-box
+{
+	width:300px;
+	height:30px;
+	margin:20px;
+	background:#53b1e5;
+	border:1px solid #53b1e5;
+	color:white;
+	font-width:800;
+	letter-spacing:2px;
+}
+.name-header1{
+	font-size: 1.25rem;
+    margin-top: 3px;
+    margin-left: 15px;
+}
